@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f2c36b;
+  --color-primary-container: #d4a853;
+  --color-primary-fixed: #ffdea6;
+  --color-primary-fixed-dim: #eec068;
+  --color-on-primary: #412d00;
+  --color-on-primary-container: #573d00;
+  --color-on-primary-fixed: #271900;
+  --color-on-primary-fixed-variant: #5d4200;
+  --color-inverse-primary: #7b5804;
+
+  --color-secondary: #dbc3a3;
+  --color-secondary-container: #57462e;
+  --color-secondary-fixed: #f8dfbe;
+  --color-secondary-fixed-dim: #dbc3a3;
+  --color-on-secondary: #3d2e17;
+  --color-on-secondary-container: #ccb596;
+  --color-on-secondary-fixed: #261905;
+  --color-on-secondary-fixed-variant: #55442c;
+
+  --color-tertiary: #e4c3b0;
+  --color-tertiary-container: #c7a896;
+  --color-tertiary-fixed: #fedcc8;
+  --color-tertiary-fixed-dim: #e1c0ad;
+  --color-on-tertiary: #402c1f;
+  --color-on-tertiary-container: #533d2f;
+  --color-on-tertiary-fixed: #29170c;
+  --color-on-tertiary-fixed-variant: #594234;
+
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+  --color-on-error: #690005;
+  --color-on-error-container: #ffdad6;
+
+  --color-background: #1a120b;
+  --color-on-background: #f1dfd3;
+  --color-surface: #1a120b;
+  --color-surface-dim: #1a120b;
+  --color-surface-bright: #42372f;
+  --color-surface-container: #271e16;
+  --color-surface-container-low: #221a13;
+  --color-surface-container-high: #322820;
+  --color-surface-container-highest: #3d332b;
+  --color-surface-container-lowest: #140d06;
+  --color-surface-variant: #3d332b;
+  --color-surface-tint: #eec068;
+  --color-on-surface: #f1dfd3;
+  --color-on-surface-variant: #d2c5b2;
+  --color-inverse-surface: #f1dfd3;
+  --color-inverse-on-surface: #382f26;
+
+  --color-outline: #9b8f7e;
+  --color-outline-variant: #4e4637;
+
+  --color-status-novo: #E74C3C;
+  --color-status-preparando: #F39C12;
+  --color-status-pronto: #27AE60;
+
+  --font-headline: 'Noto Serif', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-label: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4A853 0%, #B8912E 100%);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
