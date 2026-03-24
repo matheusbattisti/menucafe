@@ -22,7 +22,7 @@ export function Menu() {
   const [activeCategory, setActiveCategory] = useState(categorias[0]);
   const [selectedProduct, setSelectedProduct] = useState<Produto | null>(null);
   const { adicionarItem, totalItens } = useCart();
-  const sectionRefs = useRef<Record<string, HTMLDivElement | null>>({});
+  const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
 
   // Seed products on first load
   useEffect(() => {
